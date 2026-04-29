@@ -353,7 +353,11 @@ section {
   }
 
   nav ul {
-    gap: 1rem;
+    gap: 0.6rem;
+  }
+
+  header h1 {
+    display: none;
   }
 
   footer {
