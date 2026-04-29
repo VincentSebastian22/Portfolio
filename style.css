@@ -300,11 +300,17 @@ footer p {
   font-size: 0.78rem;
   color: var(--text-muted);
   letter-spacing: 0.05em;
+  transition: transform 0.3s;
 }
 
 footer p::before {
   content: "— ";
   color: var(--accent);
+}
+
+footer p:hover {
+  color: var(--text);
+  transform: translateY(-3px);
 }
 
 /* ── Animations ── */
